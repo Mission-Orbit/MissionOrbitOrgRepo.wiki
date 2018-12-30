@@ -1,0 +1,37 @@
+Hello,
+
+the idea is to build a webpage which includes all necessary features in order to develop, build and test an open source, orbital manned micro spacecraft. Everybody in the world should have the opportunity to be part in this endeavor, it shall become a product which is developed by the crowd.
+
+No matter who you are, you are welcome to participate and learn from this project.
+
+You are always welcome to get in touch with each other in order to improve this mission.
+
+
+The first draft of a webpage could look like this:
+
+{| class="wikitable"
+|-
+|OPEN SPACE PROGRAM
+|JOIN
+|(BLOG)
+|FORUM
+|WIKI
+|GIT
+|FAQ
+|-
+|THE MISSION
+|CONTRIBUTION
+| --WRITE A BLOG--
+|-
+|THE SPACECRAFT
+|MEMBERSHIP?
+|-
+|HOW IT WORKS
+|NICE TO HAVE`s 
+|-
+|WHY? 
+|INTERNSHIPS
+|-
+|ABOUT
+|DONATION
+|}
